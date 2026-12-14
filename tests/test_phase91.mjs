@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {getSuggestions,isDiscoveryQuery} from '../frontend/src/services/searchSuggestions.mjs';
+const docs=[{id:1,title:'Monthly Login and Access Report',kind:'pdf',period:'2026-11'},{id:2,title:'Monthly Security Event Report',kind:'pdf',period:'2026-07'},{id:3,title:'Password and MFA Policy',kind:'docx',period:null},{id:4,title:'Enterprise Metrics',kind:'xlsx',period:'2026-12'}];
+const get=q=>getSuggestions(q,docs);let checks=0;function check(label,fn){fn();checks++;console.log('PASS:',label);}
+check('emp discovery',()=>{assert(isDiscoveryQuery('EMP'));assert(get('emp').some(x=>x.question==='How many employees are there?'));});
+check('single-word login and logout differ',()=>{assert(get('login').some(x=>x.label==='Failed logins'));assert(get('logout').every(x=>x.label!=='Failed logins'));});
+check('report browse + generation + actual documents',()=>{const a=get('report');assert(a.some(x=>x.page==='Reports'));assert(a.some(x=>x.kind==='Generate'));assert(a.some(x=>x.doc?.id===1));});
+check('new December report discovered',()=>assert(get('dec').some(x=>x.doc?.id===4)));
+check('month filters',()=>assert(get('nov').filter(x=>x.doc).every(x=>x.doc.period==='2026-11')));
+check('year suggestions do not include undated policies',()=>{assert(get('year').some(x=>x.id==='year:2026'));assert(!get('year').some(x=>x.doc?.id===3));});
+check('top 10 ranking and preserved top 5',()=>{assert(get('top 10').every(x=>x.question?.includes('top 10')));assert(get('top 5').every(x=>x.question?.includes('top 5')));});
+check('unsupported ranking size',()=>assert.equal(get('top 101').length,0));
+check('irrelevant word',()=>assert.equal(get('banana').length,0));
+check('partial and typo',()=>{assert(get('em').some(x=>x.label==='Total employees'));assert(get('employe').length);});
+check('full questions not intercepted',()=>{assert(!isDiscoveryQuery('How many employees are there?'));assert(!isDiscoveryQuery('delete all employees'));});
+check('month follow-up stays with backend',()=>assert(!isDiscoveryQuery('nov','How many failed login attempts occurred today?')));
+check('MFA does not suggest unrelated generated reports',()=>{assert(get('mfa').some(x=>x.doc?.id===3));assert(!get('mfa').some(x=>x.kind==='Generate'));});
+check('limit',()=>assert(getSuggestions('report',docs,'auto',2).length<=2));
+check('document mode suppresses analytics',()=>assert(getSuggestions('report',docs,'documents').every(x=>!x.question)));
+check('missing inventory does not invent documents',()=>assert(!getSuggestions('report',[]).some(x=>x.doc)));
+console.log(`${checks} suggestion checks passed.`);

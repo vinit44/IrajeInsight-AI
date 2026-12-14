@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "H01",
+    "category": "holdout",
+    "question": "Aug high security events",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 647,
+    "result": "PASS",
+    "detail": "[[647]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 259.67,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM security_events s JOIN login_logs l ON l.login_id = s.login_id AND l.employee_id = s.employee_id JOIN employees e ON e.employee_id = s.employee_id JOIN departments d ON d.department_id = e.department_id LEFT JOIN access_sessions a ON a.session_id = s.session_id AND a.login_id = s.login_id AND a.employee_id = s.employee_id LEFT JOIN resources r ON r.resource_id = a.resource_id WHERE s.event_time >= @p0 AND s.event_time < @p1 AND s.severity = @p2 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-08-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-09-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "High"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-08-01T00:00:00",
+      "requestedEnd": "2026-09-01T00:00:00",
+      "effectiveStart": "2026-08-01T00:00:00",
+      "effectiveEnd": "2026-09-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        647
+      ]
+    ],
+    "sources": [
+      "security_events",
+      "login_logs",
+      "employees",
+      "departments",
+      "access_sessions",
+      "resources"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H02",
+    "category": "holdout",
+    "question": "Aug access session count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 4787,
+    "result": "PASS",
+    "detail": "[[4787]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 106.88,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM access_sessions a JOIN login_logs l ON l.login_id = a.login_id AND l.employee_id = a.employee_id JOIN employees e ON e.employee_id = a.employee_id JOIN departments d ON d.department_id = e.department_id JOIN resources r ON r.resource_id = a.resource_id WHERE a.start_time >= @p0 AND a.start_time < @p1 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-08-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-09-01T00:00:00"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-08-01T00:00:00",
+      "requestedEnd": "2026-09-01T00:00:00",
+      "effectiveStart": "2026-08-01T00:00:00",
+      "effectiveEnd": "2026-09-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        4787
+      ]
+    ],
+    "sources": [
+      "access_sessions",
+      "login_logs",
+      "employees",
+      "departments",
+      "resources"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H03",
+    "category": "holdout",
+    "question": "Oct high security events",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 658,
+    "result": "PASS",
+    "detail": "[[658]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 30.71,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM security_events s JOIN login_logs l ON l.login_id = s.login_id AND l.employee_id = s.employee_id JOIN employees e ON e.employee_id = s.employee_id JOIN departments d ON d.department_id = e.department_id LEFT JOIN access_sessions a ON a.session_id = s.session_id AND a.login_id = s.login_id AND a.employee_id = s.employee_id LEFT JOIN resources r ON r.resource_id = a.resource_id WHERE s.event_time >= @p0 AND s.event_time < @p1 AND s.severity = @p2 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-11-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "High"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-10-01T00:00:00",
+      "requestedEnd": "2026-11-01T00:00:00",
+      "effectiveStart": "2026-10-01T00:00:00",
+      "effectiveEnd": "2026-11-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        658
+      ]
+    ],
+    "sources": [
+      "security_events",
+      "login_logs",
+      "employees",
+      "departments",
+      "access_sessions",
+      "resources"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H04",
+    "category": "holdout",
+    "question": "Oct access session count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 5053,
+    "result": "PASS",
+    "detail": "[[5053]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 81.67,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM access_sessions a JOIN login_logs l ON l.login_id = a.login_id AND l.employee_id = a.employee_id JOIN employees e ON e.employee_id = a.employee_id JOIN departments d ON d.department_id = e.department_id JOIN resources r ON r.resource_id = a.resource_id WHERE a.start_time >= @p0 AND a.start_time < @p1 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-11-01T00:00:00"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-10-01T00:00:00",
+      "requestedEnd": "2026-11-01T00:00:00",
+      "effectiveStart": "2026-10-01T00:00:00",
+      "effectiveEnd": "2026-11-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        5053
+      ]
+    ],
+    "sources": [
+      "access_sessions",
+      "login_logs",
+      "employees",
+      "departments",
+      "resources"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H05",
+    "category": "holdout",
+    "question": "July successfull logins count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 18455,
+    "result": "PASS",
+    "detail": "[[18455]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 62.76,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-07-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-08-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Success"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-07-01T00:00:00",
+      "requestedEnd": "2026-08-01T00:00:00",
+      "effectiveStart": "2026-07-01T00:00:00",
+      "effectiveEnd": "2026-08-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        18455
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H06",
+    "category": "holdout",
+    "question": "July logns count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 20244,
+    "result": "PASS",
+    "detail": "[[20244]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 70.59,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-07-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-08-01T00:00:00"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-07-01T00:00:00",
+      "requestedEnd": "2026-08-01T00:00:00",
+      "effectiveStart": "2026-07-01T00:00:00",
+      "effectiveEnd": "2026-08-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        20244
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H07",
+    "category": "holdout",
+    "question": "October successfull logins count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 18192,
+    "result": "PASS",
+    "detail": "[[18192]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 53.46,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-11-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Success"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-10-01T00:00:00",
+      "requestedEnd": "2026-11-01T00:00:00",
+      "effectiveStart": "2026-10-01T00:00:00",
+      "effectiveEnd": "2026-11-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        18192
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H08",
+    "category": "holdout",
+    "question": "October logns count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 20007,
+    "result": "PASS",
+    "detail": "[[20007]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 25.88,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-11-01T00:00:00"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-10-01T00:00:00",
+      "requestedEnd": "2026-11-01T00:00:00",
+      "effectiveStart": "2026-10-01T00:00:00",
+      "effectiveEnd": "2026-11-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        20007
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H09",
+    "category": "holdout",
+    "question": "Top 7 employee IDs by failed login count in September 2026",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": [
+      [
+        624,
+        9
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        147,
+        8
+      ],
+      [
+        78,
+        7
+      ],
+      [
+        714,
+        7
+      ],
+      [
+        805,
+        7
+      ],
+      [
+        85,
+        6
+      ]
+    ],
+    "result": "PASS",
+    "detail": "[[624, 9], [16, 8], [147, 8], [78, 7], [714, 7], [805, 7], [85, 6]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 42.33,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT e.employee_id AS c0, COUNT(*) AS c1 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 GROUP BY e.employee_id ORDER BY c1 DESC, c0 ASC LIMIT 8",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-09-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Failed"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-09-01T00:00:00",
+      "requestedEnd": "2026-10-01T00:00:00",
+      "effectiveStart": "2026-09-01T00:00:00",
+      "effectiveEnd": "2026-10-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        624,
+        9
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        147,
+        8
+      ],
+      [
+        78,
+        7
+      ],
+      [
+        714,
+        7
+      ],
+      [
+        805,
+        7
+      ],
+      [
+        85,
+        6
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": true,
+    "hasMore": true,
+    "resultLimit": 7,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H10",
+    "category": "holdout",
+    "question": "Top 13 employee IDs by successful login count in September 2026",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": [
+      [
+        254,
+        31
+      ],
+      [
+        427,
+        31
+      ],
+      [
+        689,
+        31
+      ],
+      [
+        96,
+        30
+      ],
+      [
+        188,
+        30
+      ],
+      [
+        235,
+        30
+      ],
+      [
+        876,
+        30
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        192,
+        29
+      ],
+      [
+        210,
+        29
+      ],
+      [
+        266,
+        29
+      ],
+      [
+        369,
+        29
+      ],
+      [
+        853,
+        29
+      ]
+    ],
+    "result": "PASS",
+    "detail": "[[254, 31], [427, 31], [689, 31], [96, 30], [188, 30], [235, 30], [876, 30], [3, 29], [192, 29], [210, 29], [266, 29], [369, 29], [853, 29]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 109.13,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT e.employee_id AS c0, COUNT(*) AS c1 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 GROUP BY e.employee_id ORDER BY c1 DESC, c0 ASC LIMIT 14",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-09-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Success"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-09-01T00:00:00",
+      "requestedEnd": "2026-10-01T00:00:00",
+      "effectiveStart": "2026-09-01T00:00:00",
+      "effectiveEnd": "2026-10-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        254,
+        31
+      ],
+      [
+        427,
+        31
+      ],
+      [
+        689,
+        31
+      ],
+      [
+        96,
+        30
+      ],
+      [
+        188,
+        30
+      ],
+      [
+        235,
+        30
+      ],
+      [
+        876,
+        30
+      ],
+      [
+        3,
+        29
+      ],
+      [
+        192,
+        29
+      ],
+      [
+        210,
+        29
+      ],
+      [
+        266,
+        29
+      ],
+      [
+        369,
+        29
+      ],
+      [
+        853,
+        29
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": true,
+    "hasMore": true,
+    "resultLimit": 13,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H11",
+    "category": "holdout",
+    "question": "Top 37 employee IDs by failed login count in September 2026",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": [
+      [
+        624,
+        9
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        147,
+        8
+      ],
+      [
+        78,
+        7
+      ],
+      [
+        714,
+        7
+      ],
+      [
+        805,
+        7
+      ],
+      [
+        85,
+        6
+      ],
+      [
+        119,
+        6
+      ],
+      [
+        164,
+        6
+      ],
+      [
+        244,
+        6
+      ],
+      [
+        246,
+        6
+      ],
+      [
+        295,
+        6
+      ],
+      [
+        541,
+        6
+      ],
+      [
+        560,
+        6
+      ],
+      [
+        620,
+        6
+      ],
+      [
+        626,
+        6
+      ],
+      [
+        897,
+        6
+      ],
+      [
+        31,
+        5
+      ],
+      [
+        49,
+        5
+      ],
+      [
+        65,
+        5
+      ],
+      [
+        71,
+        5
+      ],
+      [
+        87,
+        5
+      ],
+      [
+        120,
+        5
+      ],
+      [
+        154,
+        5
+      ],
+      [
+        170,
+        5
+      ],
+      [
+        178,
+        5
+      ],
+      [
+        182,
+        5
+      ],
+      [
+        206,
+        5
+      ],
+      [
+        251,
+        5
+      ],
+      [
+        275,
+        5
+      ],
+      [
+        298,
+        5
+      ],
+      [
+        315,
+        5
+      ],
+      [
+        320,
+        5
+      ],
+      [
+        326,
+        5
+      ],
+      [
+        378,
+        5
+      ],
+      [
+        395,
+        5
+      ],
+      [
+        464,
+        5
+      ]
+    ],
+    "result": "PASS",
+    "detail": "[[624, 9], [16, 8], [147, 8], [78, 7], [714, 7], [805, 7], [85, 6], [119, 6], [164, 6], [244, 6], [246, 6], [295, 6], [541, 6], [560, 6], [620, 6], [626, 6], [897, 6], [31, 5], [49, 5], [65, 5], [71, 5], [87, 5], [120, 5], [154, 5], [170, 5], [178, 5], [182, 5], [206, 5], [251, 5], [275, 5], [298, 5",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 26.04,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT e.employee_id AS c0, COUNT(*) AS c1 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 GROUP BY e.employee_id ORDER BY c1 DESC, c0 ASC LIMIT 38",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-09-01T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-10-01T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Failed"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-09-01T00:00:00",
+      "requestedEnd": "2026-10-01T00:00:00",
+      "effectiveStart": "2026-09-01T00:00:00",
+      "effectiveEnd": "2026-10-01T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        624,
+        9
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        147,
+        8
+      ],
+      [
+        78,
+        7
+      ],
+      [
+        714,
+        7
+      ],
+      [
+        805,
+        7
+      ],
+      [
+        85,
+        6
+      ],
+      [
+        119,
+        6
+      ],
+      [
+        164,
+        6
+      ],
+      [
+        244,
+        6
+      ],
+      [
+        246,
+        6
+      ],
+      [
+        295,
+        6
+      ],
+      [
+        541,
+        6
+      ],
+      [
+        560,
+        6
+      ],
+      [
+        620,
+        6
+      ],
+      [
+        626,
+        6
+      ],
+      [
+        897,
+        6
+      ],
+      [
+        31,
+        5
+      ],
+      [
+        49,
+        5
+      ],
+      [
+        65,
+        5
+      ],
+      [
+        71,
+        5
+      ],
+      [
+        87,
+        5
+      ],
+      [
+        120,
+        5
+      ],
+      [
+        154,
+        5
+      ],
+      [
+        170,
+        5
+      ],
+      [
+        178,
+        5
+      ],
+      [
+        182,
+        5
+      ],
+      [
+        206,
+        5
+      ],
+      [
+        251,
+        5
+      ],
+      [
+        275,
+        5
+      ],
+      [
+        298,
+        5
+      ],
+      [
+        315,
+        5
+      ],
+      [
+        320,
+        5
+      ],
+      [
+        326,
+        5
+      ],
+      [
+        378,
+        5
+      ],
+      [
+        395,
+        5
+      ],
+      [
+        464,
+        5
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": true,
+    "hasMore": true,
+    "resultLimit": 37,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H12",
+    "category": "holdout",
+    "question": "inactve personnel count",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 30,
+    "result": "PASS",
+    "detail": "[[30]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 15.71,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM employees e JOIN departments d ON d.department_id = e.department_id WHERE e.status = @p0 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "Inactive"
+      }
+    ],
+    "coverage": {
+      "requestedStart": null,
+      "requestedEnd": null,
+      "effectiveStart": null,
+      "effectiveEnd": null,
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        30
+      ]
+    ],
+    "sources": [
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H13",
+    "category": "holdout",
+    "question": "एकूण विभाग किती आहेत?",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 10,
+    "result": "PASS",
+    "detail": "[[10]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 9.82,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM departments d LIMIT 101",
+    "parameters": [],
+    "coverage": {
+      "requestedStart": null,
+      "requestedEnd": null,
+      "effectiveStart": null,
+      "effectiveEnd": null,
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        10
+      ]
+    ],
+    "sources": [
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H14",
+    "category": "holdout",
+    "question": "काल किती अयशस्वी लॉगिन झाले?",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": 65,
+    "result": "PASS",
+    "detail": "[[65]]",
+    "status": "success",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 10.78,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": "SELECT COUNT(*) AS c0 FROM login_logs l JOIN employees e ON e.employee_id = l.employee_id JOIN departments d ON d.department_id = e.department_id WHERE l.login_time >= @p0 AND l.login_time < @p1 AND l.status = @p2 LIMIT 101",
+    "parameters": [
+      {
+        "name": "@p0",
+        "value": "2026-12-02T00:00:00"
+      },
+      {
+        "name": "@p1",
+        "value": "2026-12-03T00:00:00"
+      },
+      {
+        "name": "@p2",
+        "value": "Failed"
+      }
+    ],
+    "coverage": {
+      "requestedStart": "2026-12-02T00:00:00",
+      "requestedEnd": "2026-12-03T00:00:00",
+      "effectiveStart": "2026-12-02T00:00:00",
+      "effectiveEnd": "2026-12-03T00:00:00",
+      "partialCoverage": false,
+      "noCoverage": false
+    },
+    "actualRows": [
+      [
+        65
+      ]
+    ],
+    "sources": [
+      "login_logs",
+      "employees",
+      "departments"
+    ],
+    "truncated": false,
+    "intentionalLimit": false,
+    "hasMore": false,
+    "resultLimit": 100,
+    "documentIds": [],
+    "evidenceKeys": []
+  },
+  {
+    "id": "H15",
+    "category": "holdout",
+    "question": "How many access sessions occurred in 2024?",
+    "mode": "auto",
+    "previousQuestion": null,
+    "expected": "no_coverage",
+    "result": "PASS",
+    "detail": "no_coverage",
+    "status": "no_coverage",
+    "http": 200,
+    "provider": null,
+    "planningMethod": "business_rule",
+    "engine": null,
+    "latencyMs": 24.79,
+    "inputTokens": null,
+    "outputTokens": null,
+    "attemptCount": 0,
+    "sqlTemplate": null,
+    "parameters": null,
+    "coverage": {
+      "requestedStart": "2024-01-01T00:00:00",
+      "requestedEnd": "2025-01-01T00:00:00",
+      "effectiveStart": null,
+      "effectiveEnd": null,
+      "partialCoverage": false,
+      "noCoverage": true
+    },
+    "actualRows": null,
+    "sources": null,
+    "truncated": null,
+    "intentionalLimit": null,
+    "hasMore": null,
+    "resultLimit": null,
+    "documentIds": [],
+    "evidenceKeys": []
+  }
+]

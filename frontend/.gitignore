@@ -1,0 +1,56 @@
+# Private configuration
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+ngrok.yml
+iraje-demo-policy.yml
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build files
+bin/
+obj/
+dist/
+
+# Cache
+__pycache__/
+*.pyc
+
+# Test results
+tests/phase10/results/
+tests/phase10/failed_cases.json
+# Private credentials
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+ngrok.yml
+iraje-demo-policy.yml
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build output
+bin/
+obj/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test results
+tests/phase10/results/
+tests/phase10/failed_cases.json

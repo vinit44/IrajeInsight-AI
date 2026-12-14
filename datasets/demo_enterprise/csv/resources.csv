@@ -1,0 +1,101 @@
+resource_id,name,resource_type,sensitivity
+1,Server-001,Server,Low
+2,Server-002,Server,Low
+3,Server-003,Server,Medium
+4,Server-004,Server,Low
+5,Server-005,Server,High
+6,Server-006,Server,Medium
+7,Server-007,Server,Low
+8,Server-008,Server,Low
+9,Server-009,Server,Medium
+10,Server-010,Server,High
+11,Server-011,Server,Low
+12,Server-012,Server,Medium
+13,Server-013,Server,Low
+14,Server-014,Server,Low
+15,Server-015,Server,High
+16,Server-016,Server,Low
+17,Server-017,Server,Low
+18,Server-018,Server,Medium
+19,Server-019,Server,Low
+20,Server-020,Server,High
+21,Server-021,Server,Medium
+22,Server-022,Server,Low
+23,Server-023,Server,Low
+24,Server-024,Server,Medium
+25,Server-025,Server,High
+26,Database-026,Database,Low
+27,Database-027,Database,Medium
+28,Database-028,Database,Low
+29,Database-029,Database,Low
+30,Database-030,Database,High
+31,Database-031,Database,Low
+32,Database-032,Database,Low
+33,Database-033,Database,Medium
+34,Database-034,Database,Low
+35,Database-035,Database,High
+36,Database-036,Database,Medium
+37,Database-037,Database,Low
+38,Database-038,Database,Low
+39,Database-039,Database,Medium
+40,Database-040,Database,High
+41,Database-041,Database,Low
+42,Database-042,Database,Medium
+43,Database-043,Database,Low
+44,Database-044,Database,Low
+45,Database-045,Database,High
+46,Database-046,Database,Low
+47,Database-047,Database,Low
+48,Database-048,Database,Medium
+49,Database-049,Database,Low
+50,Database-050,Database,High
+51,Application-051,Application,Medium
+52,Application-052,Application,Low
+53,Application-053,Application,Low
+54,Application-054,Application,Medium
+55,Application-055,Application,High
+56,Application-056,Application,Low
+57,Application-057,Application,Medium
+58,Application-058,Application,Low
+59,Application-059,Application,Low
+60,Application-060,Application,High
+61,Application-061,Application,Low
+62,Application-062,Application,Low
+63,Application-063,Application,Medium
+64,Application-064,Application,Low
+65,Application-065,Application,High
+66,Application-066,Application,Medium
+67,Application-067,Application,Low
+68,Application-068,Application,Low
+69,Application-069,Application,Medium
+70,Application-070,Application,High
+71,Application-071,Application,Low
+72,Application-072,Application,Medium
+73,Application-073,Application,Low
+74,Application-074,Application,Low
+75,Application-075,Application,High
+76,Network Device-076,Network Device,Low
+77,Network Device-077,Network Device,Low
+78,Network Device-078,Network Device,Medium
+79,Network Device-079,Network Device,Low
+80,Network Device-080,Network Device,High
+81,Network Device-081,Network Device,Medium
+82,Network Device-082,Network Device,Low
+83,Network Device-083,Network Device,Low
+84,Network Device-084,Network Device,Medium
+85,Network Device-085,Network Device,High
+86,Network Device-086,Network Device,Low
+87,Network Device-087,Network Device,Medium
+88,Network Device-088,Network Device,Low
+89,Network Device-089,Network Device,Low
+90,Network Device-090,Network Device,High
+91,Network Device-091,Network Device,Low
+92,Network Device-092,Network Device,Low
+93,Network Device-093,Network Device,Medium
+94,Network Device-094,Network Device,Low
+95,Network Device-095,Network Device,High
+96,Network Device-096,Network Device,Medium
+97,Network Device-097,Network Device,Low
+98,Network Device-098,Network Device,Low
+99,Network Device-099,Network Device,Medium
+100,Network Device-100,Network Device,High

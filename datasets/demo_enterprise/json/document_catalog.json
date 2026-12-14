@@ -1,0 +1,186 @@
+[
+  {
+    "document_id": 1,
+    "path": "reports/pdf/2026-07_login_access.pdf",
+    "kind": "pdf",
+    "title": "Monthly Login and Access Report",
+    "period": "2026-07",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 2,
+    "path": "reports/pdf/2026-07_security.pdf",
+    "kind": "pdf",
+    "title": "Monthly Security Event Report",
+    "period": "2026-07",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 3,
+    "path": "reports/excel/2026-07_enterprise_metrics.xlsx",
+    "kind": "xlsx",
+    "title": "Monthly Enterprise Metrics",
+    "period": "2026-07",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 4,
+    "path": "reports/pdf/2026-08_login_access.pdf",
+    "kind": "pdf",
+    "title": "Monthly Login and Access Report",
+    "period": "2026-08",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 5,
+    "path": "reports/pdf/2026-08_security.pdf",
+    "kind": "pdf",
+    "title": "Monthly Security Event Report",
+    "period": "2026-08",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 6,
+    "path": "reports/excel/2026-08_enterprise_metrics.xlsx",
+    "kind": "xlsx",
+    "title": "Monthly Enterprise Metrics",
+    "period": "2026-08",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 7,
+    "path": "reports/pdf/2026-09_login_access.pdf",
+    "kind": "pdf",
+    "title": "Monthly Login and Access Report",
+    "period": "2026-09",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 8,
+    "path": "reports/pdf/2026-09_security.pdf",
+    "kind": "pdf",
+    "title": "Monthly Security Event Report",
+    "period": "2026-09",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 9,
+    "path": "reports/excel/2026-09_enterprise_metrics.xlsx",
+    "kind": "xlsx",
+    "title": "Monthly Enterprise Metrics",
+    "period": "2026-09",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 10,
+    "path": "reports/pdf/2026-10_login_access.pdf",
+    "kind": "pdf",
+    "title": "Monthly Login and Access Report",
+    "period": "2026-10",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 11,
+    "path": "reports/pdf/2026-10_security.pdf",
+    "kind": "pdf",
+    "title": "Monthly Security Event Report",
+    "period": "2026-10",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 12,
+    "path": "reports/excel/2026-10_enterprise_metrics.xlsx",
+    "kind": "xlsx",
+    "title": "Monthly Enterprise Metrics",
+    "period": "2026-10",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 13,
+    "path": "reports/pdf/2026-11_login_access.pdf",
+    "kind": "pdf",
+    "title": "Monthly Login and Access Report",
+    "period": "2026-11",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 14,
+    "path": "reports/pdf/2026-11_security.pdf",
+    "kind": "pdf",
+    "title": "Monthly Security Event Report",
+    "period": "2026-11",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 15,
+    "path": "reports/excel/2026-11_enterprise_metrics.xlsx",
+    "kind": "xlsx",
+    "title": "Monthly Enterprise Metrics",
+    "period": "2026-11",
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 16,
+    "path": "policies/access_control.docx",
+    "kind": "docx",
+    "title": "Access Control Policy",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 17,
+    "path": "policies/password_mfa.docx",
+    "kind": "docx",
+    "title": "Password and MFA Policy",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 18,
+    "path": "policies/after_hours.docx",
+    "kind": "docx",
+    "title": "After-Hours Access Policy",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 19,
+    "path": "policies/incident_response.docx",
+    "kind": "docx",
+    "title": "Incident Response Policy",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 20,
+    "path": "policies/data_governance.docx",
+    "kind": "docx",
+    "title": "Data Governance Policy",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 21,
+    "path": "text/data_dictionary.txt",
+    "kind": "txt",
+    "title": "Data Dictionary",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 22,
+    "path": "text/reporting_rules.txt",
+    "kind": "txt",
+    "title": "Reporting Rules",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  },
+  {
+    "document_id": 23,
+    "path": "text/source_limitations.txt",
+    "kind": "txt",
+    "title": "Source Limitations",
+    "period": null,
+    "snapshot_cutoff": "2026-12-03T13:00:00+05:30"
+  }
+]

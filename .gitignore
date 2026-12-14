@@ -1,0 +1,33 @@
+﻿
+# Private configuration
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+ngrok.yml
+iraje-demo-policy.yml
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build output
+bin/
+obj/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing results
+tests/phase10/results/
+tests/phase10/failed_cases.json
+
+# Temporary files
+*.log
+*.tmp

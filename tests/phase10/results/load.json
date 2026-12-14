@@ -1,0 +1,35 @@
+[
+  {
+    "check": "1 concurrent workers / 30 headcount requests",
+    "result": "PASS",
+    "detail": {
+      "passed": 30,
+      "requests": 30,
+      "meanMs": 10.88,
+      "p95Ms": 29.31,
+      "requestsPerSecond": 62.36
+    }
+  },
+  {
+    "check": "3 concurrent workers / 30 headcount requests",
+    "result": "PASS",
+    "detail": {
+      "passed": 30,
+      "requests": 30,
+      "meanMs": 73.58,
+      "p95Ms": 837.42,
+      "requestsPerSecond": 35.67
+    }
+  },
+  {
+    "check": "5 concurrent workers / 30 headcount requests",
+    "result": "PASS",
+    "detail": {
+      "passed": 30,
+      "requests": 30,
+      "meanMs": 10.56,
+      "p95Ms": 43.34,
+      "requestsPerSecond": 425.61
+    }
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "before": {
+    "overall": {
+      "total": 200,
+      "passed": 175,
+      "failed": 25,
+      "errors": 0,
+      "passRate": 87.5,
+      "meanMs": 621.85,
+      "p95Ms": 2834.63
+    },
+    "categories": {
+      "normal": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 214.62,
+        "p95Ms": 875.1
+      },
+      "informal": {
+        "total": 30,
+        "passed": 28,
+        "failed": 2,
+        "errors": 0,
+        "passRate": 93.33,
+        "meanMs": 152.68,
+        "p95Ms": 645.46
+      },
+      "typo": {
+        "total": 20,
+        "passed": 14,
+        "failed": 6,
+        "errors": 0,
+        "passRate": 70.0,
+        "meanMs": 936.02,
+        "p95Ms": 4422.98
+      },
+      "complex": {
+        "total": 30,
+        "passed": 24,
+        "failed": 6,
+        "errors": 0,
+        "passRate": 80.0,
+        "meanMs": 1970.35,
+        "p95Ms": 7950.46
+      },
+      "document": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 134.91,
+        "p95Ms": 529.58
+      },
+      "followup": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 34.98,
+        "p95Ms": 60.07
+      },
+      "multilingual": {
+        "total": 20,
+        "passed": 12,
+        "failed": 8,
+        "errors": 0,
+        "passRate": 60.0,
+        "meanMs": 964.59,
+        "p95Ms": 2679.35
+      },
+      "ambiguous_unsupported": {
+        "total": 20,
+        "passed": 17,
+        "failed": 3,
+        "errors": 0,
+        "passRate": 85.0,
+        "meanMs": 574.04,
+        "p95Ms": 669.18
+      }
+    },
+    "reportedFinalCallInputTokens": 186316,
+    "reportedFinalCallOutputTokens": 8507
+  },
+  "after": {
+    "overall": {
+      "total": 200,
+      "passed": 196,
+      "failed": 3,
+      "errors": 1,
+      "passRate": 98.0,
+      "meanMs": 808.56,
+      "p95Ms": 1619.19
+    },
+    "categories": {
+      "normal": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 147.76,
+        "p95Ms": 852.47
+      },
+      "informal": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 142.06,
+        "p95Ms": 849.64
+      },
+      "typo": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 63.2,
+        "p95Ms": 134.62
+      },
+      "complex": {
+        "total": 30,
+        "passed": 27,
+        "failed": 2,
+        "errors": 1,
+        "passRate": 90.0,
+        "meanMs": 4434.84,
+        "p95Ms": 25900.72
+      },
+      "document": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 136.59,
+        "p95Ms": 558.04
+      },
+      "followup": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 53.58,
+        "p95Ms": 135.05
+      },
+      "multilingual": {
+        "total": 20,
+        "passed": 20,
+        "failed": 0,
+        "errors": 0,
+        "passRate": 100.0,
+        "meanMs": 83.67,
+        "p95Ms": 296.19
+      },
+      "ambiguous_unsupported": {
+        "total": 20,
+        "passed": 19,
+        "failed": 1,
+        "errors": 0,
+        "passRate": 95.0,
+        "meanMs": 593.3,
+        "p95Ms": 2227.34
+      }
+    },
+    "reportedFinalCallInputTokens": 74823,
+    "reportedFinalCallOutputTokens": 3575
+  },
+  "resolved": [
+    "B057",
+    "B058",
+    "B063",
+    "B067",
+    "B068",
+    "B071",
+    "B077",
+    "B080",
+    "B101",
+    "B102",
+    "B103",
+    "B104",
+    "B105",
+    "B106",
+    "B165",
+    "B166",
+    "B169",
+    "B170",
+    "B171",
+    "B172",
+    "B173",
+    "B174",
+    "B188",
+    "B189",
+    "B199"
+  ],
+  "regressions": [
+    "B081",
+    "B090",
+    "B097",
+    "B187"
+  ],
+  "remainingFailures": [
+    "B081",
+    "B090",
+    "B097",
+    "B187"
+  ],
+  "passRateChangePercentagePoints": 10.5
+}

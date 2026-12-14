@@ -1,0 +1,1385 @@
+[
+  {
+    "query": "emp",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 25.983,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "employee",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 9.352,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "staff",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 14.939,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "workforce",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 14.475,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "personnel",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 7.32,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "employe",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 2.099,
+    "suggestions": [
+      {
+        "label": "Total employees",
+        "question": "How many employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active employees",
+        "question": "How many active employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Inactive employees",
+        "question": "How many inactive employees are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employee login activity",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by employee status",
+        "question": "Show employees count grouped by employee status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "login",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 4.122,
+    "suggestions": [
+      {
+        "label": "Security events · Security event type: Failed Login",
+        "question": "How many security events have Security event type equals Failed Login?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Total login attempts",
+        "question": "How many login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Successful logins",
+        "question": "How many successful login events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Failed logins",
+        "question": "How many failed login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 13,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 10,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 7,
+        "period": "2026-09",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 4,
+        "period": "2026-08",
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "authentication",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 4.111,
+    "suggestions": [
+      {
+        "label": "Total login attempts",
+        "question": "How many login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Successful logins",
+        "question": "How many successful login events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Failed logins",
+        "question": "How many failed login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees logged in today",
+        "question": "How many unique employees successfully logged in today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly login activity",
+        "question": "Show login attempt counts grouped by month.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Currently logged in employees",
+        "question": "How many distinct employees are currently logged in at the snapshot cutoff?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts by device",
+        "question": "Show login attempts count grouped by device.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts by login status",
+        "question": "Show login attempts count grouped by login status.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "logout",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.175,
+    "suggestions": [
+      {
+        "label": "Login and logout timestamps",
+        "question": "Show employee ID, login time and logout time for successful login records, most recent login first.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Recorded logouts",
+        "question": "How many successful login records have a non-null logout time?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Open login records",
+        "question": "How many successful login records have no logout time at the snapshot cutoff?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Logout time · login attempts",
+        "question": "Show logout time for login attempts records, limited to 100 rows.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Logout time · access sessions",
+        "question": "Show logout time for access sessions records, limited to 100 rows.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Logout time · security events",
+        "question": "Show logout time for security events records, limited to 100 rows.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Data Dictionary",
+        "docId": 21,
+        "period": null,
+        "kind": "Document"
+      },
+      {
+        "label": "Reporting Rules",
+        "docId": 22,
+        "period": null,
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "logn",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 1.898,
+    "suggestions": [
+      {
+        "label": "Total login attempts",
+        "question": "How many login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Successful logins",
+        "question": "How many successful login events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Failed logins",
+        "question": "How many failed login attempts are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 13,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 10,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 7,
+        "period": "2026-09",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 4,
+        "period": "2026-08",
+        "kind": "Document"
+      },
+      {
+        "label": "Login attempts by device",
+        "question": "Show login attempts count grouped by device.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "department",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 5.433,
+    "suggestions": [
+      {
+        "label": "Department count",
+        "question": "How many departments are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login activity by department",
+        "question": "Show login attempt count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Departments by department location",
+        "question": "Show departments count grouped by department location.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct department · departments",
+        "question": "How many distinct department values are in departments?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct department id · departments",
+        "question": "How many distinct department id values are in departments?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by department location",
+        "question": "Show access sessions count grouped by department location.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department location",
+        "question": "Show employees count grouped by department location.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "dept",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.665,
+    "suggestions": [
+      {
+        "label": "Department count",
+        "question": "How many departments are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees by department",
+        "question": "Show employee count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login activity by department",
+        "question": "Show login attempt count grouped by department.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Departments by department location",
+        "question": "Show departments count grouped by department location.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Total departments",
+        "question": "How many departments are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct department · departments",
+        "question": "How many distinct department values are in departments?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct department id · departments",
+        "question": "How many distinct department id values are in departments?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by department location",
+        "question": "Show access sessions count grouped by department location.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "designation",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 2.547,
+    "suggestions": [
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by designation",
+        "question": "Show access sessions count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts by designation",
+        "question": "Show login attempts count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events by designation",
+        "question": "Show security events count grouped by designation.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "designaton",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 2.149,
+    "suggestions": [
+      {
+        "label": "Employees by designation",
+        "question": "Show employees count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by designation",
+        "question": "Show access sessions count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts by designation",
+        "question": "Show login attempts count grouped by designation.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events by designation",
+        "question": "Show security events count grouped by designation.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "device",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.229,
+    "suggestions": [
+      {
+        "label": "Resources · Resource type: Network Device",
+        "question": "How many resources have Resource type equals Network Device?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions · Resource type: Network Device",
+        "question": "How many access sessions have Resource type equals Network Device?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · Resource type: Network Device",
+        "question": "How many security events have Resource type equals Network Device?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts by device",
+        "question": "Show login attempts count grouped by device.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by device",
+        "question": "Show access sessions count grouped by device.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events by device",
+        "question": "Show security events count grouped by device.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "duration",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 2.559,
+    "suggestions": [
+      {
+        "label": "Total access sessions",
+        "question": "How many access sessions are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active access sessions",
+        "question": "How many access sessions have Active status at the snapshot cutoff?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "After-hours access",
+        "question": "How many after-hours access sessions are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Average duration (seconds) · access sessions",
+        "question": "Show average duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Maximum duration (seconds) · access sessions",
+        "question": "Show maximum duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Minimum duration (seconds) · access sessions",
+        "question": "Show minimum duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Total duration (seconds) · access sessions",
+        "question": "Show total duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Average duration (seconds) · security events",
+        "question": "Show average duration (seconds) for security events.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "sensitivity",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 1.261,
+    "suggestions": [
+      {
+        "label": "Resources by resource sensitivity",
+        "question": "Show resources count grouped by resource sensitivity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions by resource sensitivity",
+        "question": "Show access sessions count grouped by resource sensitivity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events by resource sensitivity",
+        "question": "Show security events count grouped by resource sensitivity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access Control Policy",
+        "docId": 16,
+        "period": null,
+        "kind": "Document"
+      },
+      {
+        "label": "Data Dictionary",
+        "docId": 21,
+        "period": null,
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "critical",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.13,
+    "suggestions": [
+      {
+        "label": "Security events · Severity: Critical",
+        "question": "How many security events have Severity equals Critical?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Total security events",
+        "question": "How many security events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Critical security events",
+        "question": "How many critical security events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Events by severity",
+        "question": "Show security event counts grouped by severity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly security activity",
+        "question": "Show security event counts grouped by month.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 15,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 14,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 12,
+        "period": "2026-10",
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "severity",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.585,
+    "suggestions": [
+      {
+        "label": "Total security events",
+        "question": "How many security events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Critical security events",
+        "question": "How many critical security events are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Events by severity",
+        "question": "Show security event counts grouped by severity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly security activity",
+        "question": "Show security event counts grouped by month.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events by severity",
+        "question": "Show security events count grouped by severity.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "resource",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 4.438,
+    "suggestions": [
+      {
+        "label": "Security events · Security event type: Sensitive Resource Access",
+        "question": "How many security events have Security event type equals Sensitive Resource Access?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Resource count",
+        "question": "How many resources are there?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 accessed resources",
+        "question": "Show the top 10 resources by access session count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Resources by sensitivity",
+        "question": "Show resource count grouped by sensitivity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Resources by resource sensitivity",
+        "question": "Show resources count grouped by resource sensitivity.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Resources by resource type",
+        "question": "Show resources count grouped by resource type.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct resource id · resources",
+        "question": "How many distinct resource id values are in resources?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct resource name · resources",
+        "question": "How many distinct resource name values are in resources?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "session",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.345,
+    "suggestions": [
+      {
+        "label": "Total access sessions",
+        "question": "How many access sessions are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Active access sessions",
+        "question": "How many access sessions have Active status at the snapshot cutoff?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "After-hours access",
+        "question": "How many after-hours access sessions are in the entire dataset?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct access session id · access sessions",
+        "question": "How many distinct access session id values are in access sessions?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Distinct access session id · security events",
+        "question": "How many distinct access session id values are in security events?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Average duration (seconds) · access sessions",
+        "question": "Show average duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Maximum duration (seconds) · access sessions",
+        "question": "Show maximum duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Minimum duration (seconds) · access sessions",
+        "question": "Show minimum duration (seconds) for access sessions.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "today",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 1.848,
+    "suggestions": [
+      {
+        "label": "Access sessions · today",
+        "question": "How many access sessions occurred today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · today",
+        "question": "How many login attempts occurred today?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · today",
+        "question": "How many security events occurred today?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "yesterday",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.514,
+    "suggestions": [
+      {
+        "label": "Access sessions · yesterday",
+        "question": "How many access sessions occurred yesterday?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · yesterday",
+        "question": "How many login attempts occurred yesterday?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · yesterday",
+        "question": "How many security events occurred yesterday?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "year",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.813,
+    "suggestions": [
+      {
+        "label": "Login attempts in 2026 (available snapshot)",
+        "question": "How many login attempts occurred in 2026?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 13,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 14,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 15,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 10,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 11,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 12,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 7,
+        "period": "2026-09",
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "top 10",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.242,
+    "suggestions": [
+      {
+        "label": "Top 10 employees by successful logins",
+        "question": "Show the top 10 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by failed logins",
+        "question": "Show the top 10 employees by failed login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 departments by login attempts",
+        "question": "Show the top 10 departments by login attempt count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 resources by access sessions",
+        "question": "Show the top 10 resources by access session count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 10 employees by security events",
+        "question": "Show the top 10 employees by security event count.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "top 5",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.216,
+    "suggestions": [
+      {
+        "label": "Top 5 employees by successful logins",
+        "question": "Show the top 5 employees by successful login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 5 employees by failed logins",
+        "question": "Show the top 5 employees by failed login count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 5 departments by login attempts",
+        "question": "Show the top 5 departments by login attempt count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 5 resources by access sessions",
+        "question": "Show the top 5 resources by access session count.",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Top 5 employees by security events",
+        "question": "Show the top 5 employees by security event count.",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "report",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.406,
+    "suggestions": [
+      {
+        "label": "Browse all available reports and policies",
+        "kind": "Library"
+      },
+      {
+        "label": "Generate employee headcount report",
+        "question": "Generate a PDF report of total employee headcount.",
+        "kind": "Generate"
+      },
+      {
+        "label": "Generate monthly login report",
+        "question": "Generate a PDF report of login attempt counts grouped by month.",
+        "kind": "Generate"
+      },
+      {
+        "label": "Generate security summary",
+        "question": "Generate an Excel report of security event counts grouped by severity.",
+        "kind": "Generate"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 15,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 13,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 14,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 12,
+        "period": "2026-10",
+        "kind": "Document"
+      }
+    ]
+  },
+  {
+    "query": "November PDF",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.494,
+    "suggestions": [
+      {
+        "label": "Browse all available reports and policies",
+        "kind": "Library"
+      },
+      {
+        "label": "Monthly Login and Access Report",
+        "docId": 13,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 14,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Failed Login attempts · November 2026",
+        "question": "How many failed login attempts occurred in November 2026?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Successful Login attempts · November 2026",
+        "question": "How many successful login attempts occurred in November 2026?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · November 2026",
+        "question": "How many login attempts occurred in November 2026?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "October Excel",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.639,
+    "suggestions": [
+      {
+        "label": "Browse all available reports and policies",
+        "kind": "Library"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 12,
+        "period": "2026-10",
+        "kind": "Document"
+      },
+      {
+        "label": "Failed Login attempts · October 2026",
+        "question": "How many failed login attempts occurred in October 2026?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Successful Login attempts · October 2026",
+        "question": "How many successful login attempts occurred in October 2026?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · October 2026",
+        "question": "How many login attempts occurred in October 2026?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "November security report",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.755,
+    "suggestions": [
+      {
+        "label": "Monthly Security Event Report",
+        "docId": 14,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Monthly Enterprise Metrics",
+        "docId": 15,
+        "period": "2026-11",
+        "kind": "Document"
+      },
+      {
+        "label": "Browse all available reports and policies",
+        "kind": "Library"
+      }
+    ]
+  },
+  {
+    "query": "Analyst",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.164,
+    "suggestions": [
+      {
+        "label": "Employees · Designation: Analyst",
+        "question": "How many employees have Designation equals Analyst?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions · Designation: Analyst",
+        "question": "How many access sessions have Designation equals Analyst?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · Designation: Analyst",
+        "question": "How many login attempts have Designation equals Analyst?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · Designation: Analyst",
+        "question": "How many security events have Designation equals Analyst?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "Bengaluru",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 1.925,
+    "suggestions": [
+      {
+        "label": "Departments · Department location: Bengaluru",
+        "question": "How many departments have Department location equals Bengaluru?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions · Department location: Bengaluru",
+        "question": "How many access sessions have Department location equals Bengaluru?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Employees · Department location: Bengaluru",
+        "question": "How many employees have Department location equals Bengaluru?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Login attempts · Department location: Bengaluru",
+        "question": "How many login attempts have Department location equals Bengaluru?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · Department location: Bengaluru",
+        "question": "How many security events have Department location equals Bengaluru?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "Linux",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.391,
+    "suggestions": [
+      {
+        "label": "Login attempts · Device: Linux",
+        "question": "How many login attempts have Device equals Linux?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Access sessions · Device: Linux",
+        "question": "How many access sessions have Device equals Linux?",
+        "kind": "Analytics"
+      },
+      {
+        "label": "Security events · Device: Linux",
+        "question": "How many security events have Device equals Linux?",
+        "kind": "Analytics"
+      }
+    ]
+  },
+  {
+    "query": "weather",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 2.474,
+    "suggestions": []
+  },
+  {
+    "query": "banana",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.574,
+    "suggestions": []
+  },
+  {
+    "query": "salary",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 3.343,
+    "suggestions": []
+  },
+  {
+    "query": "delete employees",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.039,
+    "suggestions": []
+  },
+  {
+    "query": "top 101",
+    "mode": "auto",
+    "passed": true,
+    "localRankingMs": 0.026,
+    "suggestions": []
+  },
+  {
+    "query": "device",
+    "mode": "documents",
+    "passed": true,
+    "localRankingMs": 0.68,
+    "suggestions": []
+  }
+]

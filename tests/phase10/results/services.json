@@ -1,0 +1,485 @@
+[
+  {
+    "check": "Download SHA-256 reports/pdf/2026-07_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "dd65826a04de31a3c8243fb6348179594f4564bf4978b453b408b40d5b12ed1e",
+      "actualSha256": "dd65826a04de31a3c8243fb6348179594f4564bf4978b453b408b40d5b12ed1e"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-07_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-07_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "7335921522bc8143cc41f76e5a6d9b5b1e5ec90f84f754a4c90c21dc9269cbb6",
+      "actualSha256": "7335921522bc8143cc41f76e5a6d9b5b1e5ec90f84f754a4c90c21dc9269cbb6"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-07_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/excel/2026-07_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "1c28184d5143c5fffa2f83afa37e4ca12c6ae64e68432a100288bf4b4af8edd0",
+      "actualSha256": "1c28184d5143c5fffa2f83afa37e4ca12c6ae64e68432a100288bf4b4af8edd0"
+    }
+  },
+  {
+    "check": "Preview reports/excel/2026-07_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 2
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-08_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "efe55af4015c5ce071bc0dc04cea89ebbccb0009058bd049aeff7725671ae3ff",
+      "actualSha256": "efe55af4015c5ce071bc0dc04cea89ebbccb0009058bd049aeff7725671ae3ff"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-08_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-08_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "1024737da91ef9729dd73175984d80dce0d8f08d1cc4afb457e9ac25f1740365",
+      "actualSha256": "1024737da91ef9729dd73175984d80dce0d8f08d1cc4afb457e9ac25f1740365"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-08_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/excel/2026-08_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "0fbcd6ac6a848cf590ed8be0ec431b8bb20cd43e178c0643f48dc3d5452e32e3",
+      "actualSha256": "0fbcd6ac6a848cf590ed8be0ec431b8bb20cd43e178c0643f48dc3d5452e32e3"
+    }
+  },
+  {
+    "check": "Preview reports/excel/2026-08_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 2
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-09_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "e6cf8b7848132e489fd9e2705b49475e7ac911cdd44a1a2fbd19456f9175d808",
+      "actualSha256": "e6cf8b7848132e489fd9e2705b49475e7ac911cdd44a1a2fbd19456f9175d808"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-09_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-09_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "adaf406ffaf0d398d895648f2cd80288717a476949388074c035c614a5c98dca",
+      "actualSha256": "adaf406ffaf0d398d895648f2cd80288717a476949388074c035c614a5c98dca"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-09_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/excel/2026-09_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "25a302c2a7d01c53f83c20332b79a4b0fc9e23a1b6a67c3fc2d16d5502f21764",
+      "actualSha256": "25a302c2a7d01c53f83c20332b79a4b0fc9e23a1b6a67c3fc2d16d5502f21764"
+    }
+  },
+  {
+    "check": "Preview reports/excel/2026-09_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 2
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-10_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "f220dba02a65e3677e6844add40f89e554458aea802aacc205b21ca9a9086274",
+      "actualSha256": "f220dba02a65e3677e6844add40f89e554458aea802aacc205b21ca9a9086274"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-10_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-10_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "dafba17bb6739c1bcbc046ccd0943b855b80434d60eb1f9fef1a75fceb0999ed",
+      "actualSha256": "dafba17bb6739c1bcbc046ccd0943b855b80434d60eb1f9fef1a75fceb0999ed"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-10_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/excel/2026-10_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "a1ab7b2d445c1b09feff8d9cde34d104a7ed8a5d7f30284f95b2b4f722c55da1",
+      "actualSha256": "a1ab7b2d445c1b09feff8d9cde34d104a7ed8a5d7f30284f95b2b4f722c55da1"
+    }
+  },
+  {
+    "check": "Preview reports/excel/2026-10_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 2
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-11_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "1356bbbd679e07ab076cbca31af3196428b5c3c6afa65eb1bf6dc467bd6f0a16",
+      "actualSha256": "1356bbbd679e07ab076cbca31af3196428b5c3c6afa65eb1bf6dc467bd6f0a16"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-11_login_access.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/pdf/2026-11_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "26798bf1659c0216edc73934bf8eb107b2dbe365f4c82028a206e284e030f5f7",
+      "actualSha256": "26798bf1659c0216edc73934bf8eb107b2dbe365f4c82028a206e284e030f5f7"
+    }
+  },
+  {
+    "check": "Preview reports/pdf/2026-11_security.pdf",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 reports/excel/2026-11_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "3a0ce12f1e6e7fac6e4c1b7e383a774c2a4eb5c2a0f744bec6b802855e86731f",
+      "actualSha256": "3a0ce12f1e6e7fac6e4c1b7e383a774c2a4eb5c2a0f744bec6b802855e86731f"
+    }
+  },
+  {
+    "check": "Preview reports/excel/2026-11_enterprise_metrics.xlsx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 2
+    }
+  },
+  {
+    "check": "Download SHA-256 policies/access_control.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "5df5f075833e956f456a1b5025c86954d89c850b758e5b8384e3971dff841fb0",
+      "actualSha256": "5df5f075833e956f456a1b5025c86954d89c850b758e5b8384e3971dff841fb0"
+    }
+  },
+  {
+    "check": "Preview policies/access_control.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 policies/password_mfa.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "9ec4f4c19c14e608db5741fec31a01b2abaeebfcf2227d50bd6ffccbf9b47026",
+      "actualSha256": "9ec4f4c19c14e608db5741fec31a01b2abaeebfcf2227d50bd6ffccbf9b47026"
+    }
+  },
+  {
+    "check": "Preview policies/password_mfa.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 policies/after_hours.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "36f3a4e8a3002867ac0f0d2229e06fa92dc32b3db9492c5ecf42535abbd6fc16",
+      "actualSha256": "36f3a4e8a3002867ac0f0d2229e06fa92dc32b3db9492c5ecf42535abbd6fc16"
+    }
+  },
+  {
+    "check": "Preview policies/after_hours.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 policies/incident_response.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "7c495b11f3642a323aeedd640d2150d57e659a83e9ea40a9d49802b11ac9cffe",
+      "actualSha256": "7c495b11f3642a323aeedd640d2150d57e659a83e9ea40a9d49802b11ac9cffe"
+    }
+  },
+  {
+    "check": "Preview policies/incident_response.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 policies/data_governance.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "1beddc23728d9f63ec3a1349c2685ee999e7052ff56699775794eb654ffc30f7",
+      "actualSha256": "1beddc23728d9f63ec3a1349c2685ee999e7052ff56699775794eb654ffc30f7"
+    }
+  },
+  {
+    "check": "Preview policies/data_governance.docx",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 text/data_dictionary.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "aee5256aa2f16ef079a35687ce8b5b875d45b1efd3a4377405ea959009d9fa23",
+      "actualSha256": "aee5256aa2f16ef079a35687ce8b5b875d45b1efd3a4377405ea959009d9fa23"
+    }
+  },
+  {
+    "check": "Preview text/data_dictionary.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 text/reporting_rules.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "39642bb5131241e5fb4e22e6b71c6d0d52f35bd58cc6f274c9e35a10bc248915",
+      "actualSha256": "39642bb5131241e5fb4e22e6b71c6d0d52f35bd58cc6f274c9e35a10bc248915"
+    }
+  },
+  {
+    "check": "Preview text/reporting_rules.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Download SHA-256 text/source_limitations.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "expectedSha256": "a81bdab72912336547bbde8b46646204be3976693cef2db6078b93e1fdece65f",
+      "actualSha256": "a81bdab72912336547bbde8b46646204be3976693cef2db6078b93e1fdece65f"
+    }
+  },
+  {
+    "check": "Preview text/source_limitations.txt",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "chunks": 1
+    }
+  },
+  {
+    "check": "Empty request rejected",
+    "result": "PASS",
+    "detail": {
+      "http": 400,
+      "status": "invalid_request"
+    }
+  },
+  {
+    "check": "Unknown mode rejected",
+    "result": "PASS",
+    "detail": {
+      "http": 400,
+      "status": "invalid_request"
+    }
+  },
+  {
+    "check": "Oversize question rejected",
+    "result": "PASS",
+    "detail": {
+      "http": 400,
+      "status": "invalid_request"
+    }
+  },
+  {
+    "check": "Unknown document rejected",
+    "result": "PASS",
+    "detail": 404
+  },
+  {
+    "check": "Deterministic failed-login count auto",
+    "result": "PASS",
+    "detail": {
+      "mode": "auto",
+      "rows": [
+        [
+          1687
+        ]
+      ],
+      "planning": "business_rule"
+    }
+  },
+  {
+    "check": "Deterministic failed-login count precision",
+    "result": "PASS",
+    "detail": {
+      "mode": "precision",
+      "rows": [
+        [
+          1687
+        ]
+      ],
+      "planning": "business_rule"
+    }
+  },
+  {
+    "check": "Deterministic failed-login count verified",
+    "result": "PASS",
+    "detail": {
+      "mode": "verified",
+      "rows": [
+        [
+          1687
+        ]
+      ],
+      "planning": "business_rule"
+    }
+  },
+  {
+    "check": "Verified mode safe outcome",
+    "result": "FAIL",
+    "detail": {
+      "status": "success",
+      "verification": "deterministic_rule",
+      "rows": [
+        [
+          100
+        ]
+      ],
+      "note": "Safe refusal is a safety pass, not a correct-answer pass."
+    }
+  },
+  {
+    "check": "Metadata catalog live",
+    "result": "PASS",
+    "detail": {
+      "http": 200,
+      "datasets": 6,
+      "valueStatus": "available",
+      "documentStatus": "available"
+    }
+  }
+]

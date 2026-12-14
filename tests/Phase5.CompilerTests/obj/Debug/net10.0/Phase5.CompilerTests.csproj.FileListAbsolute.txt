@@ -1,0 +1,14 @@
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\bin\Debug\net10.0\Phase5.CompilerTests.exe
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\bin\Debug\net10.0\Phase5.CompilerTests.deps.json
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\bin\Debug\net10.0\Phase5.CompilerTests.runtimeconfig.json
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\bin\Debug\net10.0\Phase5.CompilerTests.dll
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\bin\Debug\net10.0\Phase5.CompilerTests.pdb
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.GeneratedMSBuildEditorConfig.editorconfig
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.AssemblyInfoInputs.cache
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.AssemblyInfo.cs
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.csproj.CoreCompileInputs.cache
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.dll
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\refint\Phase5.CompilerTests.dll
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.pdb
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\Phase5.CompilerTests.genruntimeconfig.cache
+D:\IrajeInsight AI\IrajeInsight-AI\tests\Phase5.CompilerTests\obj\Debug\net10.0\ref\Phase5.CompilerTests.dll

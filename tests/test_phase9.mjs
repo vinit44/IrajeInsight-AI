@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {parseReportRequest} from '../frontend/src/services/reportIntent.mjs';
+import {makeCsv,csvCell,reportMetadata,validateResult} from '../frontend/src/services/reportExport.mjs';
+let count=0;function check(name,fn){fn();console.log('PASS: '+name);count++;}
+check('PDF generation preserves department and period',()=>assert.deepEqual(parseReportRequest('Generate a PDF report of failed login attempts by department in November 2026'),{kind:'generate',format:'pdf',question:'failed login attempts by department in November 2026'}));
+check('Excel ranking export preserves metric',()=>assert.deepEqual(parseReportRequest('Export top 10 employees by successful logins to Excel'),{kind:'generate',format:'xlsx',question:'top 10 employees by successful logins'}));
+check('current result export',()=>assert.deepEqual(parseReportRequest('Download this result as CSV'),{kind:'current',format:'csv'}));
+check('stored report retrieval unchanged',()=>assert.equal(parseReportRequest('Find the November access report PDF'),null));
+check('ordinary question unchanged',()=>assert.equal(parseReportRequest('How many employees are there?'),null));
+check('missing report content requests clarification',()=>assert.equal(parseReportRequest('Create a PDF report of').kind,'clarify'));
+check('conflicting format requests clarification',()=>assert.equal(parseReportRequest('Create a PDF report of employees as CSV').kind,'clarify'));
+check('date and negation preserved',()=>assert.equal(parseReportRequest('Create failed login report for November 2026 excluding IT').question,'failed login for November 2026 excluding IT'));
+check('formula-like text escaped',()=>assert.equal(csvCell('=2+2'),'"\'=2+2"'));
+check('negative number not changed',()=>assert.equal(csvCell(-12),'"-12"'));
+check('CSV quoting',()=>assert.equal(csvCell('a,"b"'),'"a,""b"""'));
+const r={status:'success',columns:[{label:'Department',type:'text'},{label:'Count',type:'integer'}],rows:[['IT',3],['Finance',0]],sources:['login_logs'],coverage:{partialCoverage:true},truncated:true,resultLimit:2};
+check('CSV rows retain zero and count',()=>assert.equal(makeCsv(r),'\uFEFF"Department","Count"\r\n"IT","3"\r\n"Finance","0"\r\n'));
+check('metadata includes partial coverage and cap',()=>{const m=Object.fromEntries(reportMetadata(r,'question','2026-12-03T00:00:00Z'));assert.match(m['Partial coverage'],/^YES/);assert.match(m.Truncated,/^YES/);assert.equal(m['Returned rows'],2)});
+check('invalid result refused',()=>assert.throws(()=>validateResult({status:'document'})));
+check('invalid row shape refused',()=>assert.throws(()=>validateResult({...r,rows:[[1]]})));
+console.log(`${count} Phase 9 pure-function checks passed.`);

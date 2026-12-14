@@ -1,0 +1,18 @@
+[
+  {
+    "check": "Exact November PDF with Elasticsearch stopped",
+    "result": "PASS",
+    "detail": {
+      "engine": "Local lexical fallback",
+      "documents": [
+        {
+          "id": 13,
+          "title": "Monthly Login and Access Report",
+          "kind": "pdf",
+          "period": "2026-11",
+          "downloadUrl": "/api/documents/13/download"
+        }
+      ]
+    }
+  }
+]

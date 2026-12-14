@@ -1,0 +1,1 @@
+This is entirely fictional data. Approval tickets, salaries, passwords, actual company records, and live system telemetry are not available. Do not infer approval or misconduct from access logs. No network or live system access was used. Historical report values apply only to their stated period and snapshot.

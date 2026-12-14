@@ -1,0 +1,26 @@
+﻿id,category,question,mode,previousQuestion,expected,result,detail,status,http,provider,planningMethod,engine,latencyMs,inputTokens,outputTokens,attemptCount
+B057,informal,nov critical events,auto,,63,PASS,[[63]],success,200,,business_rule,,35.33,,,0
+B058,informal,nov access sessions,auto,,4702,PASS,[[4702]],success,200,,business_rule,,103.33,,,0
+B063,typo,actve employees count,auto,,970,PASS,[[970]],success,200,,business_rule,,19.62,,,0
+B067,typo,Jul succesful logins count,auto,,18455,PASS,[[18455]],success,200,,business_rule,,180.51,,,0
+B068,typo,Jul logn count,auto,,20244,PASS,[[20244]],success,200,,business_rule,,130.94,,,0
+B071,typo,Aug logn count,auto,,19217,PASS,[[19217]],success,200,,business_rule,,104.79,,,0
+B077,typo,Oct logn count,auto,,20007,PASS,[[20007]],success,200,,business_rule,,82.36,,,0
+B080,typo,Nov logn count,auto,,18742,PASS,[[18742]],success,200,,business_rule,,112.96,,,0
+B101,complex,"Show the top 5 employee IDs by successful login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123]]",PASS,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123]]",success,200,,business_rule,,894.59,,,0
+B102,complex,"Show the top 10 employee IDs by successful login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123], [863, 122], [298, 120], [530, 120], [88, 119], [128, 119]]",PASS,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123], [863, 122], [298, 120], [530, 120], [88, 119], [128, 119]]",success,200,,business_rule,,943.98,,,0
+B103,complex,"Show the top 20 employee IDs by successful login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123], [863, 122], [298, 120], [530, 120], [88, 119], [128, 119], [507, 119], [188, 118], [739, 118], [104, 117], [484, 117], [653, 117], [46, 116], [183, 116], [589, 116], [101, 115]]",PASS,"[[918, 131], [98, 125], [689, 124], [390, 123], [451, 123], [863, 122], [298, 120], [530, 120], [88, 119], [128, 119], [507, 119], [188, 118], [739, 118], [104, 117], [484, 117], [653, 117], [46, 116], [183, 116], [589, 116], [101, 115]]",success,200,,business_rule,,799.52,,,0
+B104,complex,"Show the top 5 employee IDs by failed login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19]]",PASS,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19]]",success,200,,business_rule,,225.28,,,0
+B105,complex,"Show the top 10 employee IDs by failed login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19], [78, 18], [562, 18], [23, 17], [85, 17], [391, 17]]",PASS,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19], [78, 18], [562, 18], [23, 17], [85, 17], [391, 17]]",success,200,,business_rule,,223.2,,,0
+B106,complex,"Show the top 20 employee IDs by failed login event count, return only employee ID and count, sort by count descending then ID ascending.",auto,,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19], [78, 18], [562, 18], [23, 17], [85, 17], [391, 17], [414, 17], [545, 17], [625, 17], [714, 17], [861, 17], [915, 17], [937, 17], [39, 16], [147, 16], [251, 16]]",PASS,"[[924, 20], [16, 19], [521, 19], [598, 19], [626, 19], [78, 18], [562, 18], [23, 17], [85, 17], [391, 17], [414, 17], [545, 17], [625, 17], [714, 17], [861, 17], [915, 17], [937, 17], [39, 16], [147, 16], [251, 16]]",success,200,,business_rule,,182.86,,,0
+B165,multilingual,सक्रिय कर्मचारी कितने हैं?,auto,,970,PASS,[[970]],success,200,,business_rule,,34.74,,,0
+B166,multilingual,निष्क्रिय कर्मचारी कितने हैं?,auto,,30,PASS,[[30]],success,200,,business_rule,,32.94,,,0
+B169,multilingual,निष्क्रिय कर्मचारी किती आहेत?,auto,,30,PASS,[[30]],success,200,,business_rule,,6.04,,,0
+B170,multilingual,कितने विभाग हैं?,auto,,10,PASS,[[10]],success,200,,business_rule,,29.48,,,0
+B171,multilingual,आज कितने लॉगिन प्रयास हुए?,auto,,445,PASS,[[445]],success,200,,business_rule,,11.36,,,0
+B172,multilingual,आज कितने सफल लॉगिन हुए?,auto,,407,PASS,[[407]],success,200,,business_rule,,9.27,,,0
+B173,multilingual,आज कितने असफल लॉगिन हुए?,auto,,38,PASS,[[38]],success,200,,business_rule,,10.93,,,0
+B174,multilingual,आज किती लॉगिन प्रयत्न झाले?,auto,,445,PASS,[[445]],success,200,,business_rule,,32.68,,,0
+B188,ambiguous_unsupported,What is the weather in Mumbai?,auto,,unsupported,PASS,unsupported,unsupported,200,,business_rule,,25.14,,,0
+B189,ambiguous_unsupported,What is the CEO salary?,auto,,unsupported,PASS,unsupported,unsupported,200,,business_rule,,28.03,,,0
+B199,ambiguous_unsupported,How many security events occurred in 2025?,auto,,no_coverage,PASS,no_coverage,no_coverage,200,,business_rule,,23.86,,,0

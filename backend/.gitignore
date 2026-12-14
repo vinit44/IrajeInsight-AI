@@ -1,0 +1,64 @@
+
+# ==============================
+# FRONTEND
+# ==============================
+
+node_modules/
+dist/
+dist-ssr/
+
+# ==============================
+# DOTNET BACKEND
+# ==============================
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# ==============================
+# SECRET CONFIGURATION
+# ==============================
+
+appsettings.Local.json
+appsettings.Production.json
+secrets.json
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.pfx
+
+# Allow public configuration template
+!appsettings.Local.example.json
+
+# ==============================
+# PYTHON
+# ==============================
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ==============================
+# APPLICATION RUNTIME DATA
+# ==============================
+
+logs/
+uploads/
+elastic-data/
+generated_reports/
+*.log
+
+# ==============================
+# SYSTEM FILES
+# ==============================
+
+Thumbs.db
+.DS_Store

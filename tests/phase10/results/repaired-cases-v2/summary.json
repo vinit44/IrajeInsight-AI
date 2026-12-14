@@ -1,0 +1,90 @@
+{
+  "overall": {
+    "total": 25,
+    "passed": 25,
+    "failed": 0,
+    "errors": 0,
+    "passRate": 100.0,
+    "meanMs": 171.35,
+    "p95Ms": 894.59
+  },
+  "categories": {
+    "normal": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "errors": 0,
+      "passRate": null,
+      "meanMs": null,
+      "p95Ms": null
+    },
+    "informal": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "errors": 0,
+      "passRate": 100.0,
+      "meanMs": 69.33,
+      "p95Ms": 103.33
+    },
+    "typo": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "passRate": 100.0,
+      "meanMs": 105.2,
+      "p95Ms": 180.51
+    },
+    "complex": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "passRate": 100.0,
+      "meanMs": 544.9,
+      "p95Ms": 943.98
+    },
+    "document": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "errors": 0,
+      "passRate": null,
+      "meanMs": null,
+      "p95Ms": null
+    },
+    "followup": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "errors": 0,
+      "passRate": null,
+      "meanMs": null,
+      "p95Ms": null
+    },
+    "multilingual": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "errors": 0,
+      "passRate": 100.0,
+      "meanMs": 20.93,
+      "p95Ms": 34.74
+    },
+    "ambiguous_unsupported": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "errors": 0,
+      "passRate": 100.0,
+      "meanMs": 25.68,
+      "p95Ms": 28.03
+    }
+  },
+  "reportedFinalCallInputTokens": 0,
+  "reportedFinalCallOutputTokens": 0,
+  "planned": 200,
+  "remaining": 175,
+  "selectedForThisInvocation": 25
+}

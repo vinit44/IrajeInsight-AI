@@ -1,0 +1,86 @@
+{
+  "synthetic": true,
+  "seed": 2519,
+  "start_inclusive": "2026-07-01T00:00:00+05:30",
+  "snapshot_cutoff_exclusive": "2026-12-03T13:00:00+05:30",
+  "row_counts": {
+    "departments": 10,
+    "employees": 1000,
+    "resources": 100,
+    "login_logs": 100000,
+    "access_sessions": 25000,
+    "security_events": 10000
+  },
+  "full_snapshot": {
+    "Login attempts": 100000,
+    "Successful logins": 91013,
+    "Unique successful employees": 970,
+    "Failed logins": 8987,
+    "Access sessions": 25000,
+    "Security events": 10000,
+    "Critical security events": 352
+  },
+  "today_as_of_cutoff": {
+    "Login attempts": 445,
+    "Successful logins": 407,
+    "Unique successful employees": 330,
+    "Failed logins": 38,
+    "Access sessions": 117,
+    "Security events": 49,
+    "Critical security events": 1
+  },
+  "monthly": {
+    "2026-07": {
+      "Login attempts": 20244,
+      "Successful logins": 18455,
+      "Unique successful employees": 970,
+      "Failed logins": 1789,
+      "Access sessions": 5053,
+      "Security events": 1955,
+      "Critical security events": 76
+    },
+    "2026-08": {
+      "Login attempts": 19217,
+      "Successful logins": 17506,
+      "Unique successful employees": 970,
+      "Failed logins": 1711,
+      "Access sessions": 4787,
+      "Security events": 1939,
+      "Critical security events": 71
+    },
+    "2026-09": {
+      "Login attempts": 19679,
+      "Successful logins": 17868,
+      "Unique successful employees": 970,
+      "Failed logins": 1811,
+      "Access sessions": 4872,
+      "Security events": 2034,
+      "Critical security events": 75
+    },
+    "2026-10": {
+      "Login attempts": 20007,
+      "Successful logins": 18192,
+      "Unique successful employees": 970,
+      "Failed logins": 1815,
+      "Access sessions": 5053,
+      "Security events": 2013,
+      "Critical security events": 61
+    },
+    "2026-11": {
+      "Login attempts": 18742,
+      "Successful logins": 17055,
+      "Unique successful employees": 970,
+      "Failed logins": 1687,
+      "Access sessions": 4702,
+      "Security events": 1850,
+      "Critical security events": 63
+    }
+  },
+  "integrity_checks": "passed",
+  "document_counts": {
+    "pdf": 10,
+    "xlsx": 5,
+    "docx": 5,
+    "txt": 3
+  }
+}
